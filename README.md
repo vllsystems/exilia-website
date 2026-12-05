@@ -2,7 +2,7 @@
 
 **Exilia is a PC MMORPG by VLL Systems, a persistent world where valor and fate are forged in darkness.**
 
-Set in Britannia in 888 AD, Exilia returns to an age of fractured kingdoms, Norse settlement, and contested ground. Roman roads crumble. Old stones remain. Communities endure through work, trade, loyalty, and force.
+Set in Britannia, Exilia returns to an age of fractured kingdoms, Norse settlement, and contested ground. Roman roads crumble. Old stones remain. Communities endure through work, trade, loyalty, and force.
 
 This is a grounded medieval world shaped by hardship and human ambition—without the gloss of high fantasy.
 
